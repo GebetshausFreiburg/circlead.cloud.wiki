@@ -5,6 +5,7 @@
     * profile  (Mandatory, must include all image-files which are uses from atlassian-person-pages. Must be filename of Avatar-Image.)
 * reports (Mandatory FOLDER)
   * styles.css (Mandatory for reports)
+  * stylesCategoryReport.css (Mandatory for category-reports)
   * images  (Mandatory FOLDER, is needed by OverviewReport)
     * group.png  (Mandatory, is needed by OverviewReport)
     * groupchild.png  (Mandatory, is needed by OverviewReport)
