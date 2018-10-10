@@ -1,3 +1,3 @@
 Welcome to the circlead.cloud wiki!
 
-[a relative link](Structure-of-application.md)
+[Structure of application](Structure-of-application)
