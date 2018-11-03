@@ -11,5 +11,3 @@
       * groupparent.png  (Mandatory, is needed by OverviewReport)
       * parent.png  (Mandatory, is needed by OverviewReport)
       * role.png (Mandatory, is needed by OverviewReport)
-* web (Mandatory FOLDER)
-  * styles.css (Mandatory for rendered html-files)
